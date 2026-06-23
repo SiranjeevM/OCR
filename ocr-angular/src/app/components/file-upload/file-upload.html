@@ -1,0 +1,18 @@
+<h2>OCR Text Extraction</h2>
+
+<input
+  type="file"
+  (change)="onFileSelected($event)">
+
+<br><br>
+
+<button
+  (click)="uploadFile()">
+  Extract Text
+</button>
+
+<hr>
+
+<h3>OCR Result</h3>
+
+<pre>{{ extractedText }}</pre>
